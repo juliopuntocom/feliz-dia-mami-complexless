@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-mother",
+      "description": "Abstract celebration of mothers",
+      "imageUrl": "https://picsum.photos/seed/mothersday/1200/600",
+      "imageHint": "mother celebration abstract"
+    }
+  ]
 }
