@@ -4,25 +4,25 @@
 
 @layer base {
   :root {
-    --background: 257 13% 11%;
+    --background: 75 10% 8%;
     --foreground: 0 0% 98%;
-    --card: 257 13% 14%;
+    --card: 75 10% 12%;
     --card-foreground: 0 0% 98%;
-    --popover: 257 13% 11%;
+    --popover: 75 10% 8%;
     --popover-foreground: 0 0% 98%;
-    --primary: 211 77% 56%;
+    --primary: 71 38% 44%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 269 67% 60%;
+    --secondary: 71 20% 25%;
     --secondary-foreground: 0 0% 100%;
-    --muted: 257 13% 20%;
-    --muted-foreground: 257 10% 70%;
-    --accent: 269 67% 60%;
+    --muted: 75 10% 20%;
+    --muted-foreground: 75 5% 70%;
+    --accent: 71 38% 44%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 257 13% 20%;
-    --input: 257 13% 20%;
-    --ring: 211 77% 56%;
+    --border: 75 10% 20%;
+    --input: 75 10% 20%;
+    --ring: 71 38% 44%;
     --radius: 0.75rem;
   }
 }
@@ -34,8 +34,8 @@
   body {
     @apply bg-background text-foreground selection:bg-primary/30;
     background-image: 
-      radial-gradient(circle at 0% 0%, hsla(269, 67%, 60%, 0.1) 0%, transparent 50%),
-      radial-gradient(circle at 100% 100%, hsla(211, 77%, 56%, 0.1) 0%, transparent 50%);
+      radial-gradient(circle at 0% 0%, hsla(71, 38%, 44%, 0.12) 0%, transparent 50%),
+      radial-gradient(circle at 100% 100%, hsla(71, 38%, 44%, 0.08) 0%, transparent 50%);
     background-attachment: fixed;
   }
 }
@@ -53,4 +53,14 @@
 
 .animate-float {
   animation: float 6s ease-in-out infinite;
+}
+
+@keyframes gradient {
+  0%, 100% { background-position: 0% 50% }
+  50% { background-position: 100% 50% }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient 8s ease infinite;
 }
