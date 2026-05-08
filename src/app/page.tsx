@@ -14,9 +14,9 @@ export default function MothersDayPage() {
 
   return (
     <div className="min-h-screen relative overflow-hidden flex flex-col items-center justify-center p-6 text-center">
-      {/* Decorative Cloud-like background elements using Complexless Olive */}
-      <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary cloud-blur rounded-full animate-pulse" />
-      <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-secondary cloud-blur rounded-full animate-pulse delay-700" />
+      {/* Decorative background elements using Complexless olive theme */}
+      <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/20 cloud-blur rounded-full animate-pulse" />
+      <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-secondary/10 cloud-blur rounded-full animate-pulse delay-700" />
       
       <main className="max-w-4xl w-full relative z-10 space-y-12 py-20">
         {/* Logo and Tagline */}
@@ -36,7 +36,7 @@ export default function MothersDayPage() {
             <span className="text-xs font-bold tracking-widest uppercase">Celebración Especial</span>
           </div>
           
-          <h1 className="text-5xl md:text-7xl font-bold font-headline bg-clip-text text-transparent bg-gradient-to-r from-primary via-white to-primary animate-gradient">
+          <h1 className="text-5xl md:text-7xl font-bold font-headline bg-clip-text text-transparent bg-gradient-to-r from-primary via-white to-primary animate-gradient leading-tight">
             Feliz Día de la Madre
           </h1>
           
