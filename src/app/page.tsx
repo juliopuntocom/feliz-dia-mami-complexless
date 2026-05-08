@@ -1,9 +1,17 @@
-import React from 'react';
+'use client';
+
+import React, { useState, useEffect } from 'react';
 import { Cloud, Heart, Star, Users, Sparkles } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 
 export default function MothersDayPage() {
+  const [year, setYear] = useState<number | null>(null);
+
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
+
   return (
     <div className="min-h-screen relative overflow-hidden flex flex-col items-center justify-center p-6 text-center">
       {/* Decorative Cloud-like background elements using Complexless Olive */}
@@ -11,7 +19,7 @@ export default function MothersDayPage() {
       <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-secondary cloud-blur rounded-full animate-pulse delay-700" />
       
       <main className="max-w-4xl w-full relative z-10 space-y-12 py-20">
-        {/* Logo and Tagline with high-end typography */}
+        {/* Logo and Tagline */}
         <div className="space-y-2 animate-in fade-in slide-in-from-top-4 duration-1000">
           <h2 className="text-xl md:text-2xl font-bold tracking-[0.3em] text-primary uppercase font-headline">
             COMPLEXLESS
@@ -32,22 +40,23 @@ export default function MothersDayPage() {
             Feliz Día de la Madre
           </h1>
           
-          <div className="max-w-2xl mx-auto space-y-8">
-            <p className="text-xl md:text-2xl text-muted-foreground leading-relaxed font-light">
-              En este Día de la Madre celebramos el amor, 
-              dedicación y fortaleza de todas las madres, 
-              que inspiran cada día dentro y fuera de nuestro equipo.
+          <div className="max-w-3xl mx-auto space-y-8">
+            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed font-light">
+              En esta fecha especial, desde Gestión de Nube rendimos homenaje a todas las madres por su entrega, valentía y amor infinito.
             </p>
             
             <p className="text-lg md:text-xl text-foreground font-light leading-relaxed border-l-2 border-primary/30 pl-6 italic">
-              Extendemos un afectuoso saludo y nuestro reconocimiento 
-              a las madres de cada integrante de la familia Complexless.
+              Reconocemos el esfuerzo diario de quienes, con dedicación y ternura, son ejemplo de fortaleza dentro de sus hogares y también en nuestro entorno laboral.
             </p>
             
-            <p className="text-lg text-muted-foreground leading-relaxed">
-              Gracias por su amor incondicional, por ser el apoyo constante 
-              y por formar personas increíbles que hacen grande a nuestro equipo.
-            </p>
+            <div className="space-y-6">
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                Hoy expresamos nuestro más sincero agradecimiento a cada madre que forma parte de nuestra gran familia, por ser inspiración, guía y motor de crecimiento.
+              </p>
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                Valoramos profundamente su compromiso, su cariño incondicional y la huella invaluable que dejan en cada vida que acompañan.
+              </p>
+            </div>
           </div>
         </div>
 
@@ -97,33 +106,29 @@ export default function MothersDayPage() {
 
         {/* Closing Message */}
         <div className="space-y-8 pt-12 animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-700">
-          <div className="flex justify-center gap-6 opacity-30">
-            <Cloud className="text-primary w-5 h-5" />
-            <Cloud className="text-primary w-8 h-8" />
-            <Cloud className="text-primary w-5 h-5" />
-          </div>
-          
-          <div className="max-w-xl mx-auto space-y-4">
-            <p className="text-2xl font-headline text-foreground font-light tracking-wide leading-snug">
-              Gracias por ser el corazón que impulsa<br />
-              y enriquece nuestro equipo.
+          <div className="max-w-2xl mx-auto space-y-6">
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              Con especial aprecio celebramos a nuestras compañeras y a todas las madres extraordinarias que hacen de nuestro equipo un lugar más humano y fuerte.
+            </p>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              Gracias por su dedicación, su energía y por sembrar cada día valores que construyen un mejor futuro.
             </p>
             <h4 className="text-3xl md:text-5xl font-bold text-primary font-headline mt-6 tracking-tighter">
-              ¡Feliz día, mamás!
+              ¡Les deseamos un maravilloso Día de la Madre! 💚
             </h4>
           </div>
           
           <footer className="pt-16 text-muted-foreground text-[10px] tracking-[0.3em] flex flex-col md:flex-row items-center justify-center gap-4">
-            <span>© {new Date().getFullYear()} COMPLEXLESS</span>
+            <span>© {year || '...'} COMPLEXLESS</span>
             <span className="hidden md:block w-1 h-1 rounded-full bg-primary/50" />
-            <span>Digital Celebration</span>
+            <span>Gestión de Nube</span>
             <span className="hidden md:block w-1 h-1 rounded-full bg-primary/50" />
             <span className="text-primary/70">Born In The Cloud</span>
           </footer>
         </div>
       </main>
 
-      {/* Background Floating Elements - Subtle interaction */}
+      {/* Background Floating Elements */}
       <div className="fixed inset-0 pointer-events-none overflow-hidden select-none opacity-20">
          <div className="absolute top-[20%] left-[15%] animate-float">
             <Cloud className="w-12 h-12 text-primary" />
